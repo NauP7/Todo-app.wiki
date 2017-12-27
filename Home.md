@@ -50,7 +50,7 @@
 * Fonction __updateFilterState_: Met simplement à jour les états sélectionnés du filtre nav.
 * Exporte le **Controller** vers l'**app**.
 
-## helpers.js : Constitués de fonctions génériques sur la fenêtre windows.
+## helpers.js : Constitué de fonctions génériques sur la fenêtre windows.
 * Fonction _qs_ et _qsa_ : Permet d'obtenir un ou des éléments grâce aux sélecteurs CSS. 
 * Fonction _on_: Evénement target.
 * Fonction _delegate_ : Associe un gestionnaire à l'événement pour tous les éléments qui correspondent au sélecteur, maintenant ou dans le futur, en fonction d'un élément racine.
@@ -74,5 +74,10 @@
 
 # Description du dossier _test_
 ## ControllerSpec.js : Contient l'ensemble des tests unitaires exécutés dans le programme.
+### Partie 'routing' : 
+* TEST 1 : 
+* TEST 2 :
+* TEST 3 : devrait montrer les entrées actives.
+* TEST 4 : devrait montrer les entrées complétées.
 
 ## SpecRunner.html : Lance les tests unitaires.
