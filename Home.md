@@ -76,15 +76,26 @@
 * Exporte le **Store** vers l'**app**.
 
 ## template.js : 
-* Fonction _Template_ : 
-* Fonction _show_ : 
-* Fonction _itemCounter_ : 
-* Fonction _clearCompletedButton_ : 
+* Fonction _Template_ : Définit les valeurs par défaut pour toutes les méthodes de modèle.
+* Fonction _show_ : Crée une chaîne HTML <li> et la renvoie pour l'insérer dans votre application.
+* Fonction _itemCounter_ : Affiche un compteur du nombre de tâches à terminer.
+* Fonction _clearCompletedButton_ : Met à jour le texte dans le bouton "Clear Completed".
 * Exporte le **Template** vers l'**app**.
 
 ## view.js : 
-* Fonction
-* Fonction
+* Fonction _View_ : 
+* Fonction __removeItem_ : 
+* Fonction __clearCompletedButton_ :
+* Fonction __setFilter_ :
+* Fonction __elementComplete_ :
+* Fonction __editItem_ :
+* Fonction __editItemDone_ :
+* Fonction _render_ :
+* Fonction __itemId_ :
+* Fonction __bindItemEditDone_ :
+* Fonction __bindItemEditCancel_ :
+* Fonction _bind_ : 
+* Exporte le **View** vers l'**app**.
 
 # Description du dossier _test_
 ## ControllerSpec.js : Contient l'ensemble des tests unitaires exécutés dans le programme.
