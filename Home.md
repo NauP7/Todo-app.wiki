@@ -67,10 +67,24 @@
 * Exporte le **Model** vers l'**app**.
 
 ## store.js : 
+* Fonction _Store_ : Crée un nouvel objet de stockage côté client et créera une collection vide si aucune collection n'existe déjà. Prend en paramètre le nom de la base de données qu'on souhaite utiliser.
+* Fonction _find_ : Trouve les éléments basés sur une requête donnée en tant qu'objet JS.
+* Fonction _findAll_ : Récupère toutes les données de la collection.
+* Fonction _save_ : Sauvegarde les données dans la base de données. Si aucun élément n'existe, il créera un nouvel élément, sinon il mettra simplement à jour les propriétés d'un élément existant.
+* Fonction _remove_ : Retire un élément du Store en fonction de son identifiant.
+* Fonction _drop_ : Laisse tomber tout le stockage et commence frais.
+* Exporte le **Store** vers l'**app**.
 
 ## template.js : 
+* Fonction _Template_ : 
+* Fonction _show_ : 
+* Fonction _itemCounter_ : 
+* Fonction _clearCompletedButton_ : 
+* Exporte le **Template** vers l'**app**.
 
 ## view.js : 
+* Fonction
+* Fonction
 
 # Description du dossier _test_
 ## ControllerSpec.js : Contient l'ensemble des tests unitaires exécutés dans le programme.
