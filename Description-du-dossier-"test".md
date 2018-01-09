@@ -6,7 +6,7 @@
 * TEST 8 : devrait checker le bouton "toggle all", si toutes les tâches sont terminés.
 * TEST 9 : devrait mettre en place le bouton "clear completed".
 * TEST 10 : devrait mettre en évidence le filtre "Tous" par défaut.
-* TEST 11 : devrait mettre en évidence le filtre "Actif" lors du passage dessus.
+* TEST 11 : devrait mettre en évidence le filtre "Actif" quand on commute en vue active.
 
 #### Partie 'routing' : 
 * TEST 2 : devrait montrer toutes les entrées sans itinéraire ('').
@@ -32,7 +32,7 @@
 * TEST 20 : devrait supprimer une entrée complétée du modèle.
 * TEST 21 : devrait supprimer une entrée complétée de la vue.
 
-#### Partie 'basculer élément complété' :
+#### Partie 'element complete toggle' :
 * TEST 22 : devrait mettre à jour le model.
 * TEST 23 : devrait mettre à jour la vue.
 
