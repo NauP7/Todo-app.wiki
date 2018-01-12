@@ -49,14 +49,14 @@
 * Fonction _drop_ : Abandonne tout le stockage et commence vide.
 * Exporte le **Store** vers l'**app**.
 
-## template.js : Mettre en forme les éléments qui vont être mis à jour dans le view.
+## template.js : Met en forme les éléments qui vont être mis à jour dans le view.
 * Fonction _Template_ : Définit les valeurs par défaut pour toutes les méthodes du **Template**.
 * Fonction _show_ : Crée une chaîne HTML <li> et la renvoie pour l'insérer dans l'application.
 * Fonction _itemCounter_ : Affiche un compteur du nombre de tâches à terminer.
 * Fonction _clearCompletedButton_ : Met à jour le texte dans le bouton "Clear Completed".
 * Exporte le **Template** vers l'**app**.
 
-## view.js : Mettre à jour et modifier la vue.
+## view.js : Met à jour et modifie la vue.
 * Fonction _View_ : Prend en paramètre le **Template** et effectue le lien avec les éléments HTML.
 * Fonction __removeItem_ : Supprimer un élément sur la vue en fonction de son ID.
 * Fonction __clearCompletedButton_ : Affiche ou non le bouton "ClearCompleted".
